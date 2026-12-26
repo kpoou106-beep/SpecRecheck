@@ -2,7 +2,7 @@
 
 [한국어](GUIDE.md) · [English](GUIDE.en.md) · [简体中文](GUIDE.zh-CN.md) · [Français](GUIDE.fr.md)
 
-> **RC12 预览** · 公开示例现在就能运行。工作台部分使用的是待发布的 RC12 压缩包。[查看各语言的验证记录](VALIDATION.md)
+> **RC12** · 可用 Node.js 直接运行公开示例。赞助者专用的压缩包内含支持四种语言的工作台和八个示例项目。[查看各语言的验证记录](VALIDATION.md)
 
 [返回项目简介](README.zh-CN.md) · [查看示例代码](badge.zh-CN.mjs)
 

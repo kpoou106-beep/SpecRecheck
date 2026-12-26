@@ -2,7 +2,7 @@
 
 [한국어](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [Français](README.fr.md)
 
-> **Aperçu de RC12** · Les exemples publics sont disponibles dès maintenant. Les exercices de l’atelier décrivent la prochaine archive ZIP de RC12. [Résultats par langue](VALIDATION.md)
+> **RC12** · Exécutez les exemples publics avec Node.js. L’archive ZIP réservée aux soutiens du projet contient l’atelier en quatre langues et huit projets d’exemple. [Résultats par langue](VALIDATION.md)
 
 **Cinq tests réussis sur six, avant comme après. Quel test a changé de résultat ?**
 
@@ -37,7 +37,7 @@ Dans SpecRecheck RC12, sélectionnez **Français** en haut de la page. L’inter
 
 L’exemple et le guide sont accessibles à tous dans ce dépôt. Lorsque le parrainage est disponible, le palier **SpecRecheck 작업실 à 3 $ US par mois** donne aux comptes GitHub personnels une invitation en lecture seule au dépôt privé. Les comptes d’organisation ne peuvent pas recevoir cette invitation.
 
-L’archive prévue pour RC12 comprendra l’atelier HTML, les instructions pour ChatGPT et Claude, quatre guides de démarrage et deux exemples JSON par langue. Le parrainage donne accès aux mises à jour publiées pendant sa durée. Les comptes et abonnements aux services d’IA ainsi que l’assistance individuelle ne sont pas inclus.
+L’archive de RC12 comprend l’atelier HTML, les instructions pour ChatGPT et Claude, quatre guides de démarrage et deux exemples JSON par langue. Le parrainage donne accès aux mises à jour publiées pendant sa durée. Les comptes et abonnements aux services d’IA ainsi que l’assistance individuelle ne sont pas inclus.
 
 1. Acceptez l’invitation avec le compte personnel utilisé pour le parrainage. Téléchargez le ZIP depuis le README du dépôt privé, extrayez-le et ouvrez `SpecRecheck.html` dans Chrome.
 2. Sélectionnez **Français**, puis **Atelier ChatGPT** ou **Atelier Claude**. Cliquez sur **Ouvrir**, choisissez `01-regression.fr.json`, puis **Aperçu** et **Ouvrir ce projet**. Comparez les résultats pour 10 et 20 pages.

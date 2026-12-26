@@ -2,7 +2,7 @@
 
 [한국어](GUIDE.md) · [English](GUIDE.en.md) · [简体中文](GUIDE.zh-CN.md) · [Français](GUIDE.fr.md)
 
-> **RC12 preview** · The public examples are ready to run. The workbench sections describe the upcoming RC12 ZIP. [Validation results](VALIDATION.md)
+> **RC12** · Run the public examples with Node.js. The sponsor ZIP includes the workbench in four languages and eight example projects. [Validation results](VALIDATION.md)
 
 [English overview](README.en.md)
 

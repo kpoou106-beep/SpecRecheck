@@ -2,7 +2,7 @@
 
 [한국어](GUIDE.md) · [English](GUIDE.en.md) · [简体中文](GUIDE.zh-CN.md) · [Français](GUIDE.fr.md)
 
-> **Aperçu de RC12** · Les exemples publics sont disponibles dès maintenant. Les exercices de l’atelier décrivent la prochaine archive ZIP de RC12. [Résultats par langue](VALIDATION.md)
+> **RC12** · Exécutez les exemples publics avec Node.js. L’archive ZIP réservée aux soutiens du projet contient l’atelier en quatre langues et huit projets d’exemple. [Résultats par langue](VALIDATION.md)
 
 [Retour à la présentation en français](README.fr.md)
 

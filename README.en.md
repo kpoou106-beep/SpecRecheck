@@ -2,7 +2,7 @@
 
 [한국어](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [Français](README.fr.md)
 
-> **RC12 preview** · The public examples are ready to run. The workbench sections describe the upcoming RC12 ZIP. [Validation results](VALIDATION.md)
+> **RC12** · Run the public examples with Node.js. The sponsor ZIP includes the workbench in four languages and eight example projects. [Validation results](VALIDATION.md)
 
 **The test score stayed at 5/6. Which behavior changed?**
 
@@ -37,7 +37,7 @@ Use **한국어 · English · 简体中文 · Français** at the top of the work
 
 The public repository contains the example and documentation. When sponsorship is available, the **US$3 monthly SpecRecheck 작업실 tier** includes a read-only invitation for personal GitHub accounts. Organization accounts cannot receive this invitation.
 
-The planned RC12 ZIP includes the offline HTML workbench, instructions for ChatGPT and Claude, two JSON examples per language and four localized quick-start guides. Sponsors can access updates published during their sponsorship. AI accounts, subscriptions and individual support are separate from the workbench.
+The RC12 ZIP includes the offline HTML workbench, instructions for ChatGPT and Claude, two JSON examples per language and four localized quick-start guides. Sponsors can access updates published during their sponsorship. AI accounts, subscriptions and individual support are separate from the workbench.
 
 1. Accept the invitation using the sponsoring personal account. Download the ZIP from the repository README and extract it. Open `SpecRecheck.html` in Chrome.
 2. Select **English**, then **ChatGPT workbench** or **Claude workbench**. Select **Open**, choose `01-regression.en.json`, then **Preview → Open this project**. Inspect pages 10 and 20.
