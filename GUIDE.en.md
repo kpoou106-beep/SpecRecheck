@@ -1,6 +1,10 @@
 # SpecRecheck walkthrough
 
-[English overview](README.en.md) · [한국어 사용 설명서](GUIDE.md)
+[한국어](GUIDE.md) · [English](GUIDE.en.md) · [简体中文](GUIDE.zh-CN.md) · [Français](GUIDE.fr.md)
+
+> **RC12 preview** · The public examples are ready to run. The workbench sections describe the upcoming RC12 ZIP. [Validation results](VALIDATION.md)
+
+[English overview](README.en.md)
 
 Two versions of a function pass five of the same six tests. Did the change work? In this example, it fixed the result at 20 pages and broke the result at 10. You can spot both changes by comparing individual inputs.
 
@@ -61,7 +65,7 @@ Before the repair, the follow-up should include the **After** function verbatim.
 
 ## 2. Inspect the same change in the workbench
 
-If you have a private repository invitation, accept it with the GitHub account that received it. Download the ZIP from the repository README. Extract the files to a folder and open `SpecRecheck.html` in Chrome. The short offline guide is `START-HERE.en.md`.
+If you have a private repository invitation, accept it with the GitHub account that received it. Download the ZIP from the repository README. Extract the files to a folder and open `SpecRecheck.html` in Chrome. Open `START-HERE.en.md` for the English quick start. Chinese and French examples end in `.zh-CN.json` and `.fr.json`.
 
 1. Select **English** at the top. The other options are **한국어**, **简体中文** and **Français**. Switching the interface language preserves the text in your own records.
 2. Select **ChatGPT workbench** or **Claude workbench**. The built-in weight example is separate from the badge files. Use **Save JSON** first if you have work to keep.
