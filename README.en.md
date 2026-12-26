@@ -27,6 +27,12 @@ node badge.en.mjs
 
 Keep `n >= 20` and restore the second comparison to `n > 10`. The remaining four samples stay unchanged. The example tests six values. It cannot establish correctness for every input.
 
+## License for the public examples
+
+The [MIT License](LICENSES/MIT.txt) applies only to the four example files below. Keep the copyright and permission notices in all copies or substantial portions of the code. The READMEs, guides, validation records, private sponsor workbench and ZIP are outside this license’s scope.
+
+[badge.mjs](badge.mjs) · [badge.en.mjs](badge.en.mjs) · [badge.zh-CN.mjs](badge.zh-CN.mjs) · [badge.fr.mjs](badge.fr.mjs)
+
 ## Choose a language in RC12
 
 Use **한국어 · English · 简体中文 · Français** at the top of the workbench. Interface labels, AI instructions and generated follow-ups change together. Your code, project data and recorded outputs stay unchanged. The [English guide](GUIDE.en.md) covers the public exercise and the offline workbench.

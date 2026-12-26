@@ -45,6 +45,12 @@ node badge.mjs
 
 실행 결과의 `before`, `after`, `fixed`가 위 세 열에 해당합니다. `change`는 수정 전과 수정 직후를 비교합니다. 여섯 표본만 검사하므로 표본 밖의 입력까지 보장하지 않습니다.
 
+## 공개 예제 라이선스
+
+[MIT 라이선스](LICENSES/MIT.txt)는 아래 네 예제 파일에만 적용됩니다. 모든 복사본과 코드의 상당 부분에는 저작권 표시와 허가 문구를 함께 포함하세요. README, 사용 설명서, 검증 기록과 비공개 후원자용 작업실 및 ZIP은 적용 대상에서 제외됩니다.
+
+[badge.mjs](badge.mjs) · [badge.en.mjs](badge.en.mjs) · [badge.zh-CN.mjs](badge.zh-CN.mjs) · [badge.fr.mjs](badge.fr.mjs)
+
 ## RC12 언어 선택
 
 작업실 상단에서 **한국어 · English · 简体中文 · Français** 중 하나를 선택하면 화면과 새로 만드는 AI 지침, 후속 프롬프트가 전환됩니다. 가져온 프로젝트의 입력과 코드, 실행 기록은 원문을 유지합니다. 아래에서 언어에 맞는 설명서와 실행 파일을 선택하세요.

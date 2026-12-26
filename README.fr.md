@@ -29,6 +29,12 @@ node badge.fr.mjs
 
 Le passage au badge Or à 20 pages fonctionne. À 10 pages, le lecteur reçoit désormais le badge Argent une page trop tôt. Pour rétablir le badge Bronze, conservez `n >= 20` et remplacez uniquement `n >= 10` par `n > 10`. Les quatre autres résultats restent identiques. Ces six tests couvrent les valeurs choisies, sans garantir le résultat pour tous les entiers.
 
+## Licence des exemples publics
+
+La [licence MIT](LICENSES/MIT.txt) s’applique uniquement aux quatre fichiers d’exemple ci-dessous. Conservez les mentions de droit d’auteur et d’autorisation dans toute copie ou partie substantielle du code. Les fichiers README, les guides, les résultats de vérification, l’atelier privé réservé aux soutiens du projet et son archive ZIP sont exclus du champ de cette licence.
+
+[badge.mjs](badge.mjs) · [badge.en.mjs](badge.en.mjs) · [badge.zh-CN.mjs](badge.zh-CN.mjs) · [badge.fr.mjs](badge.fr.mjs)
+
 ## Passer l’atelier en français
 
 Dans SpecRecheck RC12, sélectionnez **Français** en haut de la page. L’interface, les instructions pour ChatGPT et Claude et les consignes de suivi passent en français. Vos propres données, le code et les réponses déjà enregistrées restent dans leur langue d’origine. Les autres langues disponibles sont **한국어**, **English** et **简体中文**.
