@@ -4,14 +4,14 @@
 
 SpecRecheck helps you compare AI-generated code against the original request and its explicit revisions. A review identifies what to preserve, what still needs evidence and what to ask the model to do next.
 
-[한국어](README.md) · [Run the example](badge.mjs) · [Korean walkthrough](GUIDE.md)
+[English walkthrough](GUIDE.en.md) · [한국어](README.md) · [Run the example](badge.en.mjs) · [Korean walkthrough](GUIDE.md)
 
 ## Try the public example
 
-A reading app awards bronze (동) for pages 0–10, silver (은) for 11–20 and gold (금) from 21. The request changes **only page 20** to gold. Download [badge.mjs](badge.mjs) with **Download raw file** and run it locally with Node.js. No extra packages, network requests or AI accounts are needed.
+A reading app awards Bronze for pages 0–10, Silver for 11–20 and Gold from 21. The request changes **only page 20** to gold. Download [badge.en.mjs](badge.en.mjs) with **Download raw file** and run it locally with Node.js. No extra packages, network requests or AI accounts are needed.
 
 ```sh
-node badge.mjs
+node badge.en.mjs
 ```
 
 | Check | Before | After | Corrected |
@@ -23,15 +23,19 @@ node badge.mjs
 
 Keep `n >= 20` and restore the second comparison to `n > 10`. The remaining four samples stay unchanged. The example tests six values. It cannot establish correctness for every input.
 
+## Choose a language in RC11
+
+Use **한국어 · English · 简体中文 · Français** at the top of the workbench. Interface labels, AI instructions and generated follow-ups change together. Your code, project data and recorded outputs stay unchanged. The [English guide](GUIDE.en.md) covers the public exercise and the offline workbench.
+
 ## Workbench access
 
 The public repository contains the example and documentation. Sponsorship is unavailable while GitHub reviews the profile. Once active, the **US$3 monthly SpecRecheck 작업실 tier** includes a read-only invitation for personal GitHub accounts. Organization accounts cannot receive this invitation.
 
-The private repository offers the Korean HTML workbench, ChatGPT and Claude instructions, two JSON examples and updates posted during your sponsorship. AI accounts, subscriptions and individual support are separate from the workbench.
+The private repository offers the RC11 offline HTML workbench, instructions for ChatGPT and Claude, two pairs of Korean and English JSON examples and updates posted during your sponsorship. AI accounts, subscriptions and individual support are separate from the workbench.
 
 1. Accept the invitation using the sponsoring personal account. Download the ZIP from the repository README and extract it. Open `SpecRecheck.html` in Chrome.
-2. Choose **ChatGPT 작업실** or **Claude 작업실**. Use **열기 → JSON 파일 선택** to select `01-regression.json`, then **미리보기 → 이 프로젝트 열기**. Inspect pages 10 and 20.
-3. Repeat with `02-repaired.json`. The latest comparison should show six passes and zero new regressions. Save your own projects with **JSON 저장** before switching files.
+2. Select **English**, then **ChatGPT workbench** or **Claude workbench**. Select **Open**, choose `01-regression.en.json`, then **Preview → Open this project**. Inspect pages 10 and 20.
+3. Repeat with `02-repaired.en.json`. The latest comparison should show six passes and zero new regressions. Use **Save JSON** before changing projects.
 
 The HTML runs locally without a server or API key. You choose what to share with AI services. Model agreement alone cannot verify that a test ran.
 
