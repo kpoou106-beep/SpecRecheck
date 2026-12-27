@@ -2,7 +2,9 @@
 
 [한국어](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [Français](README.fr.md)
 
-> **RC12** · 공개 예제는 Node.js로 바로 실행할 수 있습니다. 후원자용 ZIP에는 네 언어의 작업실과 예제 프로젝트 8개가 들어 있습니다. [언어별 검증 기록](VALIDATION.md)
+> **RC29** · 공개 예제는 Node.js로 바로 실행할 수 있습니다. 후원자용 ZIP에는 네 언어의 작업실과 예제 프로젝트 8개가 들어 있습니다. [언어별 검증 기록](VALIDATION.md)
+
+RC29는 기록에서 잘못된 통과를 찾습니다. 검증실에서는 표본 충족률과 전체 조건 판정을 따로 표시합니다.
 
 **수정 전에도 5/6, 수정 후에도 5/6. 실패한 입력은 바뀌었습니다.**
 
@@ -51,7 +53,7 @@ node badge.mjs
 
 [badge.mjs](badge.mjs) · [badge.en.mjs](badge.en.mjs) · [badge.zh-CN.mjs](badge.zh-CN.mjs) · [badge.fr.mjs](badge.fr.mjs)
 
-## RC12 언어 선택
+## RC29 언어 선택
 
 작업실 상단에서 **한국어 · English · 简体中文 · Français** 중 하나를 선택하면 화면과 새로 만드는 AI 지침, 후속 프롬프트가 전환됩니다. 가져온 프로젝트의 입력과 코드, 실행 기록은 원문을 유지합니다. 아래에서 언어에 맞는 설명서와 실행 파일을 선택하세요.
 

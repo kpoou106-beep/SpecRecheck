@@ -2,7 +2,15 @@
 
 [한국어](GUIDE.md) · [English](GUIDE.en.md) · [简体中文](GUIDE.zh-CN.md) · [Français](GUIDE.fr.md)
 
-> **RC12** · Exécutez les exemples publics avec Node.js. L’archive ZIP réservée aux soutiens du projet contient l’atelier en quatre langues et huit projets d’exemple. [Résultats par langue](VALIDATION.md)
+> **RC29** · Exécutez les exemples publics avec Node.js. L’archive ZIP réservée aux soutiens du projet contient l’atelier en quatre langues et huit projets d’exemple. [Résultats par langue](VALIDATION.md)
+
+RC29 contrôle les preuves pour repérer les validations erronées. Le laboratoire distingue le taux de réussite des échantillons du verdict sur la totalité des exigences.
+
+## Passer de RC12 à RC29
+
+Conservez séparément le JSON du projet et la sauvegarde du laboratoire. Décompressez RC29 dans un nouveau dossier et importez une copie du projet. Ouvrez l’exemple de diagnostic des preuves dans le laboratoire. En v2, une seule exigence sur trois est satisfaite et la valeur 10 manque dans la plage testée. En v1, les trois exigences sont satisfaites.
+
+Pour `badge(9..11) = bronze`, tester uniquement 9 et 11 laisse 10 sans vérification. Notez la paire observée, par exemple `badge(10)=bronze`. Vérifiez séparément la provenance des données.
 
 [Retour à la présentation en français](README.fr.md)
 

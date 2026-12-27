@@ -1,8 +1,39 @@
-# SpecRecheck RC12 · 검증 기록 · Validation · 验证记录 · Résultats
+# SpecRecheck RC29 · 검증 기록 · Validation · 验证记录 · Résultats
 
 [한국어](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [Français](README.fr.md)
 
-2026-12-27 · RC12 · GitHub Sponsors
+## 2026-12-28 · RC29 · GitHub Sponsors
+
+RC29는 제공된 기록을 대조합니다. 이 검사는 실행 기록의 진위나 AI 응답의 정확도를 보증하지 않습니다. 아래 RC12 실계정 기록과 이번 검사를 구분해 주세요.
+
+RC29 compares supplied evidence. These checks do not authenticate logs or measure AI accuracy. Live ChatGPT and Claude results below are historical RC12 results.
+
+本次核对的是 RC29 的记录和判定逻辑。下方的 AI 实测数据来自 RC12。  
+Les contrôles de RC29 portent sur les preuves et les verdicts. Les essais en direct avec les deux IA concernent RC12.
+
+| 검사 · Check | 결과 · Result |
+| --- | --- |
+| Public badge examples · 4 languages | 5/6 → 5/6 → 6/6 in each language |
+| Current automated checks | 206 + 48 + 128 = 382/382 |
+| Fixed release and graph checks | 100/100 |
+| Synthetic cases | 12,000/12,000 |
+| Evidence marked observed despite missing runs or a different input | RC12 incorrectly passed 7/7. RC29 marked all 7 unverified. Both accepted the matching control. |
+| Chrome · evidence diagnostic example | v2 1/3, mismatch and missing input 10. v1 3/3, pass. |
+| Sponsor ZIP downloaded from GitHub | 517,983 bytes · 34 files · byte-for-byte match |
+
+**이전 버전 호환성** · 기존 기대값을 고정한 별도 334건 중 288건이 일치했습니다. 46건의 판정 차이 중 44건은 RC24에서도 확인됐습니다. 추가 두 건은 두 AI의 의견이 달라도 기록에 반례가 있으면 최종 불일치로 표시하는 예제입니다. 이전 프로젝트는 원본을 백업하고 사본을 열어 다시 확인하세요.
+
+**Compatibility** · 288 of 334 archived expectations matched. Of the 46 differences, 44 were also present in RC24. The two additional differences reflect a recorded counterexample taking precedence over a reviewer disagreement in the demo. Recheck copies of earlier projects and keep original backups.
+
+SHA-256 · `SpecRecheck-Sponsors-RC29.zip`
+
+```text
+f0ffeac562b6f9fa023182de68083b1ad9a0d6002c2f37fd8a6a76b0bdd88dff
+```
+
+---
+
+## 2026-12-27 · RC12 · Archive · 이전 기록 · 历史记录 · Archives
 
 | 언어 · Language · 语言 · Langue | ChatGPT | Claude | `fee` | `badge` |
 | --- | --- | --- | --- | --- |

@@ -2,7 +2,9 @@
 
 [한국어](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [Français](README.fr.md)
 
-> **RC12** · 可用 Node.js 直接运行公开示例。赞助者专用的压缩包内含支持四种语言的工作台和八个示例项目。[查看各语言的验证记录](VALIDATION.md)
+> **RC29** · 可用 Node.js 直接运行公开示例。赞助者专用的压缩包内含支持四种语言的工作台和八个示例项目。[查看各语言的验证记录](VALIDATION.md)
+
+RC29 会核对记录，找出误判为通过的项目。验证室分别显示样本通过率和完整条件的判定结果。
 
 **修改前后都通过了 6 个测试中的 5 个。失败的还是同一个吗？**
 
@@ -35,7 +37,7 @@ node badge.zh-CN.mjs
 
 [badge.mjs](badge.mjs) · [badge.en.mjs](badge.en.mjs) · [badge.zh-CN.mjs](badge.zh-CN.mjs) · [badge.fr.mjs](badge.fr.mjs)
 
-## 在 RC12 中切换语言
+## 在 RC29 中切换语言
 
 工作台顶部有 **한국어、English、简体中文、Français** 四个按钮。切换语言后，界面、AI 指令和新生成的后续提示词会一起切换。你输入的代码、项目内容和已记录的输出会保留原文。要更新已保存在 ChatGPT 或 Claude 项目中的指令，请重新复制并保存对应语言的版本。
 
@@ -43,7 +45,7 @@ node badge.zh-CN.mjs
 
 公开仓库包含文档和可运行的示例。若 GitHub Sponsors 页面已开放 **SpecRecheck 작업실** 档位，使用 GitHub 个人账号每月赞助 **3 美元**，即可收到私有仓库的只读访问邀请。组织账号无法接收这类邀请。
 
-RC12 压缩包包含离线工作台、ChatGPT 与 Claude 的指令、四种语言的入门指南以及每种语言两个 JSON 示例。赞助期间可以获取发布的更新。AI 账号、订阅费用和一对一支持均不包含在内。
+RC29 压缩包包含离线工作台、ChatGPT 与 Claude 的指令、四种语言的入门指南以及每种语言两个 JSON 示例。赞助期间可以获取发布的更新。AI 账号、订阅费用和一对一支持均不包含在内。
 
 1. 用发起赞助的个人账号接受邀请，从私有仓库的 README 下载 ZIP 并解压。用 Chrome 打开 `SpecRecheck.html`。
 2. 点击 **简体中文**，进入 **ChatGPT 工作台** 或 **Claude 工作台**。点击 **打开**，选择 `01-regression.zh-CN.json`，再依次点击 **预览** 和 **打开此项目**。对照 10 页和 20 页的结果。

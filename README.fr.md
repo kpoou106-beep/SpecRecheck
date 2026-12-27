@@ -2,7 +2,9 @@
 
 [한국어](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [Français](README.fr.md)
 
-> **RC12** · Exécutez les exemples publics avec Node.js. L’archive ZIP réservée aux soutiens du projet contient l’atelier en quatre langues et huit projets d’exemple. [Résultats par langue](VALIDATION.md)
+> **RC29** · Exécutez les exemples publics avec Node.js. L’archive ZIP réservée aux soutiens du projet contient l’atelier en quatre langues et huit projets d’exemple. [Résultats par langue](VALIDATION.md)
+
+RC29 contrôle les preuves pour repérer les validations erronées. Le laboratoire distingue le taux de réussite des échantillons du verdict sur la totalité des exigences.
 
 **Cinq tests réussis sur six, avant comme après. Quel test a changé de résultat ?**
 
@@ -37,13 +39,13 @@ La [licence MIT](LICENSES/MIT.txt) s’applique uniquement aux quatre fichiers d
 
 ## Passer l’atelier en français
 
-Dans SpecRecheck RC12, sélectionnez **Français** en haut de la page. L’interface, les instructions pour ChatGPT et Claude et les consignes de suivi passent en français. Vos propres données, le code et les réponses déjà enregistrées restent dans leur langue d’origine. Les autres langues disponibles sont **한국어**, **English** et **简体中文**.
+Dans SpecRecheck RC29, sélectionnez **Français** en haut de la page. L’interface, les instructions pour ChatGPT et Claude et les consignes de suivi passent en français. Vos propres données, le code et les réponses déjà enregistrées restent dans leur langue d’origine. Les autres langues disponibles sont **한국어**, **English** et **简体中文**.
 
 ## Accéder à l’atelier hors ligne
 
 L’exemple et le guide sont accessibles à tous dans ce dépôt. Lorsque le parrainage est disponible, le palier **SpecRecheck 작업실 à 3 $ US par mois** donne aux comptes GitHub personnels une invitation en lecture seule au dépôt privé. Les comptes d’organisation ne peuvent pas recevoir cette invitation.
 
-L’archive de RC12 comprend l’atelier HTML, les instructions pour ChatGPT et Claude, quatre guides de démarrage et deux exemples JSON par langue. Le parrainage donne accès aux mises à jour publiées pendant sa durée. Les comptes et abonnements aux services d’IA ainsi que l’assistance individuelle ne sont pas inclus.
+L’archive de RC29 comprend l’atelier HTML, les instructions pour ChatGPT et Claude, quatre guides de démarrage et deux exemples JSON par langue. Le parrainage donne accès aux mises à jour publiées pendant sa durée. Les comptes et abonnements aux services d’IA ainsi que l’assistance individuelle ne sont pas inclus.
 
 1. Acceptez l’invitation avec le compte personnel utilisé pour le parrainage. Téléchargez le ZIP depuis le README du dépôt privé, extrayez-le et ouvrez `SpecRecheck.html` dans Chrome.
 2. Sélectionnez **Français**, puis **Atelier ChatGPT** ou **Atelier Claude**. Cliquez sur **Ouvrir**, choisissez `01-regression.fr.json`, puis **Aperçu** et **Ouvrir ce projet**. Comparez les résultats pour 10 et 20 pages.

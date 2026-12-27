@@ -2,7 +2,15 @@
 
 [한국어](GUIDE.md) · [English](GUIDE.en.md) · [简体中文](GUIDE.zh-CN.md) · [Français](GUIDE.fr.md)
 
-> **RC12** · Run the public examples with Node.js. The sponsor ZIP includes the workbench in four languages and eight example projects. [Validation results](VALIDATION.md)
+> **RC29** · Run the public examples with Node.js. The sponsor ZIP includes the workbench in four languages and eight example projects. [Validation results](VALIDATION.md)
+
+RC29 checks recorded evidence for false passes. The lab separates sample coverage from the verdict on the full requirement.
+
+## Upgrading from RC12
+
+Keep separate copies of the original project JSON and lab backup. Extract RC29 into a new folder and import a project copy. Try the evidence diagnostic example in the lab. In v2 only one of three requirements passes, and the range check flags missing input 10. In v1 all three pass.
+
+For `badge(9..11) = bronze`, testing only 9 and 11 leaves 10 unverified. Record the observed pair, for example `badge(10)=bronze`. Verify the source of the record separately.
 
 [English overview](README.en.md)
 
